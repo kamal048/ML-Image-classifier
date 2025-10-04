@@ -1,0 +1,19 @@
+cat > .gitignore << 'EOF'
+# OS / Python
+.DS_Store
+__pycache__/
+*.pyc
+
+# Virtual envs
+.venv/
+
+# Training artifacts
+results/logs/
+saved_models/
+*.keras
+*.h5
+*.tfrecord
+
+# Jupyter
+*.ipynb_checkpoints/
+EOF
